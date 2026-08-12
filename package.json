@@ -1,0 +1,7 @@
+{
+  "name": "tool-api-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Give your WhatsApp bot custom tools: your own endpoint on Vercel's free tier (Odyssean Academy class starter)",
+  "license": "MIT"
+}

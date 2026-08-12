@@ -1,0 +1,5 @@
+{
+  "functions": {
+    "api/tool.js": { "maxDuration": 30 }
+  }
+}
